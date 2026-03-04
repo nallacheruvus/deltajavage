@@ -1,0 +1,13 @@
+create database deltajavamarch;
+use deltajavamarch; 
+create table logins(username varchar(50) primary key, password varchar(50));
+insert into logins values('satish','satish');
+insert into logins values('sirish','sirish');
+insert into logins values('hamid','hamid');
+insert into logins values('tabassum','tabassum');
+insert into logins values('robert','rober');
+insert into logins values('meenakshi','meenakshi');
+insert into logins values('kamakshi','kamakshi');
+insert into logins values('kamal','kamal');
+insert into logins values('karthik','karthik');
+insert into logins values('jugal','jugal');
